@@ -59,7 +59,7 @@ document.getElementById("form").addEventListener("submit", async function (e) {
         );
 
         const uid = userCred.user.uid;
-        const acctBalance = 150000;
+        const acctBalance = 100000;
 
 
         firstName = firstName.slice(0,1).toUpperCase() + firstName.slice(1).toLowerCase();
